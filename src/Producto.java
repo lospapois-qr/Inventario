@@ -37,7 +37,7 @@ public class Producto {
     public void setSku(String sku) {
         this.sku = sku;
     }
-
+    
     public double getPrecio() {
         return precio;
     }
@@ -60,6 +60,9 @@ public class Producto {
         this.sku = sku;
         this.precio = precio;
         this.categoria = categoria;
+    }
+
+    public Producto() {
     }
    
 }
