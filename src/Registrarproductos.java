@@ -1,22 +1,26 @@
 /*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * /Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-
+import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
 
 /**
  *
  * @author CBTIS275
  */
 public class Registrarproductos extends javax.swing.JFrame {
+ 
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Registrarproductos.class.getName());
 
-    /**
-     * Creates new form Registrarproductos
-     */
+        private   DefaultTableModel modelo;
+
     public Registrarproductos() {
         initComponents();
+               
+
+       modelo = (DefaultTableModel) Tablaproducto.getModel();
     }
 
     /**
@@ -28,46 +32,46 @@ public class Registrarproductos extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        Nombre = new javax.swing.JLabel();
-        Cantidad = new javax.swing.JLabel();
-        Sku = new javax.swing.JLabel();
-        Precio = new javax.swing.JLabel();
-        Categoria = new javax.swing.JLabel();
-        jTextField1 = new javax.swing.JTextField();
-        jTextField2 = new javax.swing.JTextField();
-        jTextField3 = new javax.swing.JTextField();
-        jTextField4 = new javax.swing.JTextField();
-        jTextField5 = new javax.swing.JTextField();
+        nombre = new javax.swing.JLabel();
+        cantidad = new javax.swing.JLabel();
+        sku = new javax.swing.JLabel();
+        precio = new javax.swing.JLabel();
+        categoria = new javax.swing.JLabel();
+        Nombre = new javax.swing.JTextField();
+        Cantidad = new javax.swing.JTextField();
+        Sku = new javax.swing.JTextField();
+        Precio = new javax.swing.JTextField();
+        Categoria = new javax.swing.JTextField();
         jButton1 = new javax.swing.JButton();
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTable1 = new javax.swing.JTable();
+        Tablaproducto = new javax.swing.JTable();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        Nombre.setText("nombre");
+        nombre.setText("nombre");
 
-        Cantidad.setText("cantidad");
+        cantidad.setText("cantidad");
 
-        Sku.setText("SKU");
+        sku.setText("SKU");
 
-        Precio.setText("precio");
+        precio.setText("precio");
 
-        Categoria.setText("categoria");
+        categoria.setText("categoria");
 
-        jTextField1.setText("jTextField1");
+        Nombre.setText("jTextField1");
 
-        jTextField2.setText("jTextField2");
+        Cantidad.setText("jTextField2");
 
-        jTextField3.setText("jTextField3");
+        Sku.setText("jTextField3");
 
-        jTextField4.setText("jTextField4");
+        Precio.setText("jTextField4");
 
-        jTextField5.setText("jTextField5");
+        Categoria.setText("jTextField5");
 
         jButton1.setText("enviar formulario");
         jButton1.addActionListener(this::jButton1ActionPerformed);
 
-        jTable1.setModel(new javax.swing.table.DefaultTableModel(
+        Tablaproducto.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null, null},
                 {null, null, null, null, null},
@@ -78,7 +82,7 @@ public class Registrarproductos extends javax.swing.JFrame {
                 "Nombre", "cantidad", "sku", "precio", "categoria"
             }
         ));
-        jScrollPane1.setViewportView(jTable1);
+        jScrollPane1.setViewportView(Tablaproducto);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -90,25 +94,25 @@ public class Registrarproductos extends javax.swing.JFrame {
                         .addGap(14, 14, 14)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addGroup(layout.createSequentialGroup()
-                                .addComponent(Categoria)
+                                .addComponent(categoria)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(jTextField5, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addComponent(Categoria, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addComponent(Precio)
+                                .addComponent(precio)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(jTextField4, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addComponent(Precio, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addComponent(Sku)
+                                .addComponent(sku)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(jTextField3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addComponent(Sku, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addComponent(Cantidad)
+                                .addComponent(cantidad)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addComponent(Cantidad, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addComponent(Nombre)
+                                .addComponent(nombre)
                                 .addGap(62, 62, 62)
-                                .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                                .addComponent(Nombre, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(45, 45, 45)
                         .addComponent(jButton1)))
@@ -121,24 +125,24 @@ public class Registrarproductos extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addGap(76, 76, 76)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(Nombre)
-                    .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(nombre)
+                    .addComponent(Nombre, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(Cantidad)
-                    .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(cantidad)
+                    .addComponent(Cantidad, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(20, 20, 20)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(Sku)
-                    .addComponent(jTextField3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(sku)
+                    .addComponent(Sku, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(23, 23, 23)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(Precio)
-                    .addComponent(jTextField4, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(precio)
+                    .addComponent(Precio, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(22, 22, 22)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(Categoria)
-                    .addComponent(jTextField5, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(categoria)
+                    .addComponent(Categoria, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 51, Short.MAX_VALUE)
                 .addComponent(jButton1)
                 .addGap(43, 43, 43))
@@ -152,7 +156,51 @@ public class Registrarproductos extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        // TODO add your handling code here:
+if (Nombre.getText().trim().isEmpty()
+   ||Cantidad.getText().trim().isEmpty()
+   ||Sku.getText().trim().isEmpty()
+   ||Precio.getText().trim().isEmpty()
+   ||Categoria.getText().trim().isEmpty()){
+    
+    JOptionPane.showMessageDialog(this,"Porfavor, completa todos los campos.");
+    
+    return;
+}     
+try{
+    //Crear un objeto Producto
+    Producto producto = new Producto();
+    
+    //Guardar los datos usando setters
+    producto.setNombre(Nombre.getText().trim());
+    
+    producto.setCantidad(Integer.parseInt(Cantidad.getText().trim()));
+    producto.setSku(Sku.getText().trim());
+    producto.setPrecio(Double.parseDouble(Precio.getText().trim()));
+    
+    producto.setCategoria(Categoria.getText().trim());
+           
+    //Agregar la informacion a la tabla usando getters
+    modelo.addRow(new Object[]{
+     producto.getNombre(),
+     producto.getCantidad(),
+     producto.getSku(),
+     producto.getPrecio(),
+     producto.getCategoria()
+             }); 
+    //Limpiar los campos
+    Nombre.setText("");
+    Cantidad.setText("");
+    Sku.setText("");
+    Precio.setText("");
+    Categoria.setText("");
+    
+    JOptionPane.showMessageDialog(this,"Prodecto regitrado correctamente.");
+}catch(NumberFormatException e){
+    
+    JOptionPane.showMessageDialog(this,"Cantiada y precio deben ser numeros validos.");
+  
+   
+}       
     }//GEN-LAST:event_jButton1ActionPerformed
 
     /**
@@ -181,18 +229,18 @@ public class Registrarproductos extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JLabel Cantidad;
-    private javax.swing.JLabel Categoria;
-    private javax.swing.JLabel Nombre;
-    private javax.swing.JLabel Precio;
-    private javax.swing.JLabel Sku;
+    private javax.swing.JTextField Cantidad;
+    private javax.swing.JTextField Categoria;
+    private javax.swing.JTextField Nombre;
+    private javax.swing.JTextField Precio;
+    private javax.swing.JTextField Sku;
+    private javax.swing.JTable Tablaproducto;
+    private javax.swing.JLabel cantidad;
+    private javax.swing.JLabel categoria;
     private javax.swing.JButton jButton1;
     private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTable jTable1;
-    private javax.swing.JTextField jTextField1;
-    private javax.swing.JTextField jTextField2;
-    private javax.swing.JTextField jTextField3;
-    private javax.swing.JTextField jTextField4;
-    private javax.swing.JTextField jTextField5;
+    private javax.swing.JLabel nombre;
+    private javax.swing.JLabel precio;
+    private javax.swing.JLabel sku;
     // End of variables declaration//GEN-END:variables
 }
